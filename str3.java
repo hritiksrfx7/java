@@ -10,6 +10,6 @@ class Test{
            String s2 = "     Welcome to JAVA       ";
            System.out.println(s2.length());
            System.out.println(s2.trim().length());
-           
+           System.out.println(s2.replace( "Welcome","rdrcr"));
     }
 }
